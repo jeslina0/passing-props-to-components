@@ -1,0 +1,4 @@
+[0803/231917.041:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
+[0803/231940.354:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
+[0804/111337.745:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
+[0804/111525.240:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
